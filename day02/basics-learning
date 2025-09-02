@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# this is a practise script
+
+<< comment
+ 
+here anything will not considered
+
+comment
+
+name="Vivek2Good"
+
+echo "Name is $name and date is $(date)"
+
+echo "Enter your name:"
+
+read username
+
+echo "You entered $username"
